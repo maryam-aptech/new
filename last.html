@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        .box {
+            height: 30vh;
+            width: 35vh;
+            background-color: lightpink;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="container">
+        <div class="aptech text-center">box</div>
+        <div class="aptech text-denger">box</div>
+        <div class="aptech bg-success text-white text-center">box</div>
+    </section>
+    <section>
+        <div class="box overflow-scroll z-1">
+        <img src="./istockphoto-1483745473-612x612.jpg" alt="">
+        </div>
+    </section>
+    <button class="btn-primary">Submit</button>
+    <div class="body"></div>
+    <script>
+        let element = document.getElementsByClassName("btn-primary")[0];
+        let body = document.getElementsByClassName("body")[0];
+        element.addEventListener("click", () => {
+            body.innerHTML = `<div class="alert alert-primary" role="alert">
+  A simple primary alert—check it out!
+</div>`
+        }
+        )
+    </script>
+
+
+
+
+    <scipt src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrety="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+</body>
+
+</html>

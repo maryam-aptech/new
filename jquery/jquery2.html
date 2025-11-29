@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section id="container">
+        <div class="box">
+            <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda itaque sit, iusto praesentium temporibus tempore.</p>
+            <h2>hello</h2>
+            <h4></h4>
+        </div>
+    </section>
+    <button class="apply">Apply</button>
+
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+        <script>
+            $(document).ready(function(){
+                $('.apply').hover(function(){
+                    $('h2').text('button was clicked')
+                    $('#container .box').css({
+                        "background-color":"red"
+                    })
+                    $('.para,h3').css({
+                        "color":"blue"
+                    })
+                })
+            })
+        </script>
+
+</body>
+</html>
